@@ -28,11 +28,20 @@ my projects and contact information.
 
 ## Website Screenshot
 
-![Portfolio Screenshot](screenshots/portfolio1.png)
-![Portfolio Screenshot](screenshots/portfolio2.png)
+## Website Screenshots
+
+
+## Website Screenshots
+
+![Portfolio Homepage](./screenshots/portfolio1.png)
+
+![Portfolio About and Skills](./screenshots/portfolio2.png)
+
+
 
 ## Author
 
 Ranu
+
 
 Aspiring Cloud and DevOps Engineer
