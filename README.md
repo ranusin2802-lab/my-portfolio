@@ -27,9 +27,9 @@ my projects and contact information.
 [View My Portfolio](http://ranu-my-portfolio-website-2026.s3-website.ap-south-1.amazonaws.com)
 
 ## Website Screenshot
-![Portfolio Screenshot 1](screenshots/portfolio1.png)
+![Portfolio Screenshot 1](Screenshots/portfolio1.png)
 
-![Portfolio Screenshot 2](screenshots/portfolio2.png)
+![Portfolio Screenshot 2](Screenshots/portfolio2.png)
 
 
 
