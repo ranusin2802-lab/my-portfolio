@@ -28,7 +28,8 @@ my projects and contact information.
 
 ## Website Screenshot
 
-![Portfolio Screenshot](screenshot/portfolio1.png,portfolio2.png,portfolio3.png,portfolio4.png)
+![Portfolio Screenshot](screenshots/portfolio1.png.png)
+![Portfolio Screenshot](screenshots/portfolio2.png.png)
 
 ## Author
 
